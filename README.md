@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm <strong>TrustedBOY</strong></h1>
+<h1 align="center">Hi, I'm <strong>TrustedBOY</strong></h1>
 <p align="center">Computer Engineering Student • Game Dev Enthusiast • Cloud Learner</p>
 
 ---
