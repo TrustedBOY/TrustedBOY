@@ -6,16 +6,16 @@
 ## 🔧 Skills & Technologies
 
 **Languages:**  
-C++, Java, Python, C#, JavaScript, HTML, CSS, C
+C++, Java, Python, C#, JavaScript, HTML, CSS, C, SQL
 
 **Tools & Frameworks:**  
-Unity, SFML, Maven, Git, GitHub, VS Code, IntelliJ  
+Unity, UnrealEngine, SFML, Maven, Git, GitHub, PostgreSQL  
 
-**Cloud & Systems:**  
-Google Cloud, Linux systems, containerization basics  
+**Systems:**  
+Linux systems, containerization basics  
 
 **Interests:**  
-Game development, cloud computing, OOP, data structures, digital design, systems programming
+Game development, data structures, systems programming, database management
 
 ---
 
