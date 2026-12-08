@@ -6,24 +6,22 @@
 ## 🔧 Skills & Technologies
 
 **Languages:**  
-C++, Java, Python, C#, JavaScript, HTML, CSS, C, SQL
+C++, Java, Python, C#, JavaScript, HTML, CSS, C, SQL  
 
 **Tools & Frameworks:**  
-Unity, UnrealEngine, SFML, Maven, Git, GitHub, PostgreSQL  
+Unity, Unreal Engine, PostgreSQL, SFML, Maven, Git, GitHub  
 
 **Systems:**  
 Linux systems, containerization basics  
 
 **Interests:**  
-Game development, data structures, systems programming, database management
+Game development, data structures, systems programming, database management  
 
 ---
 
 ## 🚀 Current Work
-- Developing a **Turn-Base Top-Down Tank Game** with my team  
-- Improving my **Unity** and **cloud fundamentals**
-- Building a **Top-Down Shooter Game** using Unity  
-- Studying **Java, C++, C#, Python basics**, and computer architecture
+- Improving my **Unity** and **database** fundamentals    
+- Studying **C++, C#, Python**, and computer architecture  
 
 ---
 
